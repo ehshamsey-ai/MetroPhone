@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MetroPhone" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/metro_black</item>
+        <item name="android:statusBarColor">@color/metro_black</item>
+        <item name="android:navigationBarColor">@color/metro_black</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+
+    <style name="Theme.MetroPhone.InCall" parent="Theme.MetroPhone">
+        <item name="android:showWhenLocked">true</item>
+        <item name="android:turnScreenOn">true</item>
+        <item name="android:windowShowWallpaper">false</item>
+    </style>
+</resources>
